@@ -9,7 +9,7 @@ The format string reminds the printf format string and consists of characters an
 General format of data access specifiers is `%{[0][<width>][!]<size><index>}`:
 - the `'0'` character specifies that the resulting number is prefixed by one or '0' characters if number of digits is less than the field width;
 - the `<width>` field specifies the minimum width of the formatted string, in characters;
-- the `'!'` means that the leading zeroes must be disabled;
+- the `'!'` means that the leading zeroes must be disabled. This option is needed when the user needs to ignore the state of `"Remove leading zero digits"` checkbox;
 - the <size> field specifies the size of the binary data being accessed. There are three sizes represented with `'b'/'B'` (1 byte), `'w'/'W'` (2 bytes) and `'d'/'D'` (4 bytes). Lowercase \<size\>s will generate lowercase hexadecimal numbers, uppercase \<size\>s will generate uppercase numbers;
 - the `<index>` field specifies zero-based index of the data element. For one byte data, the `<index>` field can take values 0..15, for two byte data valid values are 0..7, for four byte data index can take values 0..3.
 
