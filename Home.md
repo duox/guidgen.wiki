@@ -15,6 +15,8 @@ General format of data access specifiers is `%{[0][<width>][!]<size><index>}`:
 
 Additional format specifier `%s`, added for compatibility purposes, takes one parameter and outputs exactly the string given, surrounding it with `<<` and `>>` characters. The format is `%{s'string'}` where <string> is any sequence of characters that doesn't contain `'\''`. If the `"Use << and >> around template names"` option is active, output string will be formatted as `<<string>>`, otherwise it's just `string`.
 
+To output the percent sign (`%`), the standard form is used: '%%'.
+
 The following table summarizes all supported format specifiers.
 
 | Format       | Description |
